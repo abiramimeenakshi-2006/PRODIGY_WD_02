@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;  /* Horizontal center */
+  align-items: center;      /* Vertical center */
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;  /* Light color (AliceBlue) */
+}
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 350px;
+  color: #333;
+}
+h1 {
+  margin-bottom: 20px;
+  font-size: 2.5em;
+  color: #222;
+}
+
+#display {
+  font-size: 3em;
+  margin: 20px 0;
+  font-weight: bold;
+  color: #000;
+}
+
+.buttons {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  color: white; /* text color */
+}
+
+/* Different colors for each button */
+button:nth-child(1) { background-color: #28a745; }  /* Start = Green */
+button:nth-child(2) { background-color: #ffc107; }  /* Pause = Yellow */
+button:nth-child(3) { background-color: #dc3545; }  /* Reset = Red */
+button:nth-child(4) { background-color: #007bff; }  /* Lap = Blue */
+
+/* Hover effect */
+button:hover {
+  opacity: 0.85;
+}
